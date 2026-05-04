@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "BxtRHJaY1Io=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\lauravhidalgom\\Documents\\Ejercicios\\Prueba\\RegistroEstudiantes\\RegistroEstudiantes.Application\\RegistroEstudiantes.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lauravhidalgom\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
